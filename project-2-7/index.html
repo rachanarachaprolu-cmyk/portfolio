@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wordclock</title>
+    <link rel="stylesheet" href="./css/main.css">
+    <script src="./js/wordclock.js"></script>
+    <script src="./js/p5/p5.min.js"></script>
+    <script src="./js/sketch.js"></script>
+</head>
+
+<body>
+    <div>
+
+        <!-- TENA_THIRDHALF___ -->
+        <span class="letter row0 column0 wordMinutes10 wordMinutes50">T</span>
+        <span class="letter row0 column1 wordMinutes10 wordMinutes50">E</span>
+        <span class="letter row0 column2 wordMinutes10 wordMinutes50">N</span>
+        <span class="letter row0 column3 wordMinutes20 wordMinutes40">A</span>
+        <span class="letter row0 column4">N</span>
+        <span class="letter row0 column5 wordMinutes20 wordMinutes40">T</span>
+        <span class="letter row0 column6 wordMinutes20 wordMinutes40">H</span>
+        <span class="letter row0 column7 wordMinutes20 wordMinutes40">I</span>
+        <span class="letter row0 column8 wordMinutes20 wordMinutes40">R</span>
+        <span class="letter row0 column9 wordMinutes20 wordMinutes40">D</span>
+        <span class="letter row0 column10 wordMinutes30">H</span>
+        <span class="letter row0 column11 wordMinutes30">A</span>
+        <span class="letter row0 column12 wordMinutes30">L</span>
+        <span class="letter row0 column13 wordMinutes30">F</span>
+        <span class="letter row0 column14">M</span>
+        <span class="letter row0 column15">O</span>
+        <span class="letter row0 column16">M</span>
+
+
+
+        <!-- MINUTES_PASTO_SIX -->
+        <span class="letter row1 column0 wordMinutes10 wordMinutes50">M</span>
+        <span class="letter row1 column1 wordMinutes10 wordMinutes50">I</span>
+        <span class="letter row1 column2 wordMinutes10 wordMinutes50">N</span>
+        <span class="letter row1 column3 wordMinutes10 wordMinutes50">U</span>
+        <span class="letter row1 column4 wordMinutes10 wordMinutes50">T</span>
+        <span class="letter row1 column5 wordMinutes10 wordMinutes50">E</span>
+        <span class="letter row1 column6 wordMinutes10 wordMinutes50">S</span>
+        <span class="letter row1 column7">U</span>
+        <span class="letter row1 column8 wordPast">P</span>
+        <span class="letter row1 column9 wordPast">A</span>
+        <span class="letter row1 column10 wordPast">S</span>
+        <span class="letter row1 column11 wordPast wordTo">T</span>
+        <span class="letter row1 column12 wordTo">O</span>
+        <span class="letter row1 column13">K</span>
+        <span class="letter row1 column14 wordhour6">S</span>
+        <span class="letter row1 column15 wordhour6">I</span>
+        <span class="letter row1 column16 wordhour6">X</span>
+
+
+        <!-- TWONEIGHTENFIVE__ -->
+        <span class="letter row2 column0 wordhour2">T</span>
+        <span class="letter row2 column1 wordhour2">W</span>
+        <span class="letter row2 column2 wordhour2 wordhour1">O</span>
+        <span class="letter row2 column3 wordhour1">N</span>
+        <span class="letter row2 column4 wordhour1 wordhour8">E</span>
+        <span class="letter row2 column5 wordhour8">I</span>
+        <span class="letter row2 column6 wordhour8">G</span>
+        <span class="letter row2 column7 wordhour8">H</span>
+        <span class="letter row2 column8 wordhour8 wordhour10">T</span>
+        <span class="letter row2 column9 wordhour10">E</span>
+        <span class="letter row2 column10 wordhour10">N</span>
+        <span class="letter row2 column11 wordhour5">F</span>
+        <span class="letter row2 column12 wordhour5">I</span>
+        <span class="letter row2 column13 wordhour5">V</span>
+        <span class="letter row2 column14 wordhour5">E</span>
+        <span class="letter row2 column15">V</span>
+        <span class="letter row2 column16">E</span>
+
+
+        <!-- THREELEVENINEFOUR -->
+        <span class="letter row3 column0 wordhour3">T</span>
+        <span class="letter row3 column1 wordhour3">H</span>
+        <span class="letter row3 column2 wordhour3">R</span>
+        <span class="letter row3 column3 wordhour3">E</span>
+        <span class="letter row3 column4 wordhour3 wordhour11">E</span>
+        <span class="letter row3 column5 wordhour11">L</span>
+        <span class="letter row3 column6 wordhour11">E</span>
+        <span class="letter row3 column7 wordhour11">V</span>
+        <span class="letter row3 column8 wordhour11">E</span>
+        <span class="letter row3 column9 wordhour11 wordhour9">N</span>
+        <span class="letter row3 column10 wordhour9">I</span>
+        <span class="letter row3 column11 wordhour9">N</span>
+        <span class="letter row3 column12 wordhour9">E</span>
+        <span class="letter row3 column13 wordhour4">F</span>
+        <span class="letter row3 column14 wordhour4">O</span>
+        <span class="letter row3 column15 wordhour4">U</span>
+        <span class="letter row3 column16 wordhour4">R</span>
+
+
+        <!-- SEVEN_IN_THE_____ -->
+        <span class="letter row4 column0 wordhour7">S</span>
+        <span class="letter row4 column1 wordhour7">E</span>
+        <span class="letter row4 column2 wordhour7">V</span>
+        <span class="letter row4 column3 wordhour7">E</span>
+        <span class="letter row4 column4 wordhour7">N</span>
+        <span class="letter row4 column5">A</span>
+        <span class="letter row4 column6 wordInThe">I</span>
+        <span class="letter row4 column7 wordInThe">N</span>
+        <span class="letter row4 column8">A</span>
+        <span class="letter row4 column9 wordInThe">T</span>
+        <span class="letter row4 column10 wordInThe">H</span>
+        <span class="letter row4 column11 wordInThe">E</span>
+        <span class="letter row4 column12">R</span>
+        <span class="letter row4 column13">I</span>
+        <span class="letter row4 column14">S</span>
+        <span class="letter row4 column15">H</span>
+        <span class="letter row4 column16">I</span>
+
+
+        <!-- MORNINGAFTERNOON_ -->
+        <span class="letter row5 column0 wordMorning">M</span>
+        <span class="letter row5 column1 wordMorning">O</span>
+        <span class="letter row5 column2 wordMorning">R</span>
+        <span class="letter row5 column3 wordMorning">N</span>
+        <span class="letter row5 column4 wordMorning">I</span>
+        <span class="letter row5 column5 wordMorning">N</span>
+        <span class="letter row5 column6 wordMorning">G</span>
+        <span class="letter row5 column7 wordAfter">A</span>
+        <span class="letter row5 column8 wordAfter">F</span>
+        <span class="letter row5 column9 wordAfter">T</span>
+        <span class="letter row5 column10 wordAfter">E</span>
+        <span class="letter row5 column11 wordAfter">R</span>
+        <span class="letter row5 column12 wordAfter wordhour12">N</span>
+        <span class="letter row5 column13 wordAfter wordhour12">O</span>
+        <span class="letter row5 column14 wordAfter wordhour12">O</span>
+        <span class="letter row5 column15 wordAfter wordhour12">N</span>
+        <span class="letter row5 column16">O</span>
+
+
+        <!-- EVENINGMIDNIGHT__ -->
+        <span class="letter row6 column0 wordEvening">E</span>
+        <span class="letter row6 column1 wordEvening">V</span>
+        <span class="letter row6 column2 wordEvening">E</span>
+        <span class="letter row6 column3 wordEvening">N</span>
+        <span class="letter row6 column4 wordEvening">I</span>
+        <span class="letter row6 column5 wordEvening">N</span>
+        <span class="letter row6 column6 wordEvening">G</span>
+        <span class="letter row6 column7 wordhour0">M</span>
+        <span class="letter row6 column8 wordhour0">I</span>
+        <span class="letter row6 column9 wordhour0">D</span>
+        <span class="letter row6 column10 wordhour0 wordNight">N</span>
+        <span class="letter row6 column11 wordhour0 wordNight">I</span>
+        <span class="letter row6 column12 wordhour0 wordNight">G</span>
+        <span class="letter row6 column13 wordhour0 wordNight">H</span>
+        <span class="letter row6 column14 wordhour0 wordNight">T</span>
+        <span class="letter row6 column15">A</span>
+        <span class="letter row6 column16">Y</span>
+    </div>
+</body>
+
+</html>
